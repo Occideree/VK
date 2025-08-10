@@ -1,0 +1,88 @@
+[
+  {
+    "company": "Центр Технологий",
+    "direction": "Машинное обучение",
+    "dates": "август 2025январь 2026",
+    "position": "ML-инженер",
+    "technologies": [
+      "Python"
+    ],
+    "city": "Москва",
+    "work_format": "Комбинированный",
+    "employment": "Частичная",
+    "link": "https://internship.vk.company/vacancy/1167"
+  },
+  {
+    "company": "Центр Технологий",
+    "direction": "Разработка",
+    "dates": "август 2025январь 2026",
+    "position": "Backend-разработчик",
+    "technologies": [
+      "Java",
+      "Python"
+    ],
+    "city": "Москва",
+    "work_format": "Комбинированный",
+    "employment": "Частичная",
+    "link": "https://internship.vk.company/vacancy/1166"
+  },
+  {
+    "company": "Экосистемые сервисы",
+    "direction": "Digital",
+    "dates": "август 2025январь 2026",
+    "position": "Технический писатель",
+    "technologies": [],
+    "city": "Санкт-Петербург",
+    "work_format": "Комбинированный",
+    "employment": "Частичная",
+    "link": "https://internship.vk.company/vacancy/1165"
+  },
+  {
+    "company": "Центр Технологий",
+    "direction": "Разработка",
+    "dates": "август 2025январь 2026",
+    "position": "Разработчик C++",
+    "technologies": [
+      "Git",
+      "Boost",
+      "Docker",
+      "Hadoop",
+      "Java",
+      "Kafka",
+      "Python",
+      "Airflow",
+      "S3",
+      "K8s",
+      "CI/CD",
+      "YTSaurus",
+      "Aerospike",
+      "C++17"
+    ],
+    "city": "Москва",
+    "work_format": "Комбинированный",
+    "employment": "Частичная",
+    "link": "https://internship.vk.company/vacancy/1164"
+  },
+  {
+    "company": "VK Records",
+    "direction": "Управление проектами",
+    "dates": "август 2025январь 2026",
+    "position": "Менеджер проектов",
+    "technologies": [],
+    "city": "Москва",
+    "work_format": "Офисный",
+    "employment": "Полная",
+    "link": "https://internship.vk.company/vacancy/1163"
+  },
+  {
+    "company": "Центральный Маркетинг",
+    "direction": "Маркетинг",
+    "dates": "август 2025январь 2026",
+    "position": "Трафик-менеджер",
+    "technologies": [],
+    "city": "Москва",
+    "work_format": "Офисный",
+    "employment": "Полная",
+    "link": "https://internship.vk.company/vacancy/1162"
+  }
+]

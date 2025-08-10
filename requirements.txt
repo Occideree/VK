@@ -1,0 +1,10 @@
+vkbottle==4.3.12
+requests
+beautifulsoup4
+fuzzywuzzy
+python-Levenshtein
+better-profanity
+schedule
+sentence-transformers
+playwright
+numpy
